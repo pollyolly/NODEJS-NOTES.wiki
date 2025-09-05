@@ -36,6 +36,52 @@ function runHeavyTask() {
   });
 }
 ```
+Caching
+```javascript
+//In memory, fastest and good for light data
+const cache = new Map();
+
+function getUser(id) {
+  if (cache.has(id)) {
+     return cache.get(id);
+  }
+  const user = fetchUserFromDB(id);
+  cache.set(id, user);
+  return user;
+}
+//Redis (persistent and distributed)
+const redis = require('redis');
+const client = redis.createClient();
+
+client.get('user:123', (err, reply) => {
+  if (reply) return JSON.parse(reply);
+  // Fetch from DB and set
+});
+```
+Clustering and Worker threads
+- Use cluster module to scale across CPU
+- One instance per CPU more concurrency
+- Use worker_threads for CPU intensive tasks
+```javascript
+const cluster = require('cluster');
+const os = require('os');
+
+if (cluster.isMaster) {
+  os.cpus().forEach(() => cluster.fork());
+} else {
+  require('./app');
+}
+```
+Monitor and Profile
+- Use prom-client with Grafana
+```
+const client = require('prom-client');
+const httpRequestDurationMicroseconds = new client.Histogram({
+  name: 'http_request_duration_ms',
+  help: 'Duration of HTTP requests in ms',
+  labelNames: ['method', 'route', 'code'],
+});
+```
 ### Security
 sql 
 - use parameter in sql to prevent sql injection
