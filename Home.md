@@ -1,6 +1,12 @@
 ## Node Js
 
 ### Security
+sql 
+- use parameter in sql to prevent sql injection
+```javascript
+const query = 'SELECT * FROM users WHERE email = ?';
+connection.query(query, [req.body.email]);
+```
 jwt
 ```javascript
 const jwt = require('jsonwebtoken');
