@@ -1,4 +1,14 @@
 ## Node Js
+- Node Js is non-blocking
+- Node Js runs on Single Threaded Loop
+- Off loads heavy work (file system, database etc) to background thread
+### Performance
+- Blocking codes halt the loop -> affect performance
+
+Always use asynchronous API and use Promise or async/await to avoid callback hell
+```
+
+```
 
 ### Security
 sql 
@@ -69,4 +79,3 @@ const xss = require('xss-clean');
 app.use(mongoSanitize());
 app.use(xss());
 ```
-### Performance
