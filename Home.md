@@ -74,7 +74,7 @@ if (cluster.isMaster) {
 ```
 Monitor and Profile
 - Use prom-client with Grafana
-```
+```javascript
 const client = require('prom-client');
 const httpRequestDurationMicroseconds = new client.Histogram({
   name: 'http_request_duration_ms',
