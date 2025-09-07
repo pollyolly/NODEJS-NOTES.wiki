@@ -82,6 +82,28 @@ const httpRequestDurationMicroseconds = new client.Histogram({
   labelNames: ['method', 'route', 'code'],
 });
 ```
+Run on multiple CPU using Cluster
+```javascript
+const cluster = require('cluster');
+const http = require('http');
+const totalCPUs = require('os').cpus().length;
+
+if (cluster.isPrimary) {
+  for (let i = 0; i < totalCPUs; i++) {
+    cluster.fork();
+  }
+} else {
+  http.createServer((req, res) => {
+    res.writeHead(200);
+    res.end('Server Response: Success');
+  }).listen(8000);
+}
+```
+Run on multiple CPU using PM2
+```
+$pm install -g pm2
+$pm2 start app.js -i max  # Runs app on all available CPU cores
+```
 ### Security
 sql 
 - use parameter in sql to prevent sql injection
