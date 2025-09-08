@@ -3,6 +3,9 @@
 - Node Js runs on Single Threaded Loop
 - Off loads heavy work (file system, database etc) to background thread
 - Always use asynchronous (Promise and async-await) to maximize performance
+### Other Resource
+[Real World Example](https://www.w3schools.com/nodejs/nodejs_real_world_examples.asp)
+
 ### Performance
 - Blocking codes halt the loop -> affect performance
 
