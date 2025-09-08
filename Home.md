@@ -104,6 +104,7 @@ Run on multiple CPU using PM2
 $pm install -g pm2
 $pm2 start app.js -i max  # Runs app on all available CPU cores
 ```
+[PM2 Sample Setup](https://medium.com/aws-tip/nodejs-wiki-development-setup-2f5b03d1cec6)
 ### Security
 sql 
 - use parameter in sql to prevent sql injection
