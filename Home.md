@@ -112,7 +112,7 @@ sql
 const query = 'SELECT * FROM users WHERE email = ?';
 connection.query(query, [req.body.email]);
 ```
-jwt
+JWT or [PASETO](https://medium.com/@johnmark_76235/jwt-and-paseto-web-tokens-313a4142fbf5)
 ```javascript
 const jwt = require('jsonwebtoken');
 
