@@ -76,6 +76,19 @@ $nvm alias default node
 #After install the latest Version Re-install any global package
 $nvm install node --reinstall-packages-from=node
 ```
+### Generate Executable Node Js
+As of this day pkg support below >= node18 for compilation of single executable file.
+```bash
+#Install pkg
+$npm install -g pkg
+
+#Generate single executable file
+$pkg index.js --targets node18-macos-arm64 -o test_execute
+
+#Run the executable file
+./test_execute
+```
+
 ### Performance
 - Blocking codes halt the loop -> affect performance
 
