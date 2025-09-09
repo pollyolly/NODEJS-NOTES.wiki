@@ -5,7 +5,77 @@
 - Always use asynchronous (Promise and async-await) to maximize performance
 ### Other Resource
 [Real World Example](https://www.w3schools.com/nodejs/nodejs_real_world_examples.asp)
+### Complete Uninstall Node Js
+```bash
+$which node
+/opt/homebrew/opt/node@20/bin/node
+$brew uninstall node@20
 
+#Remove the configuration in .zshrc
+$vi ~/.zshrc
+
+export PATH="/opt/homebrew/opt/node@20/bin:$PATH"
+export LDFLAGS="-L/opt/homebrew/opt/node@20/lib"
+export CPPFLAGS="-I/opt/homebrew/opt/node@20/include"
+```
+```bash
+$which node
+/usr/local/bin/node
+
+$sudo rm -r /usr/local/bin/node
+$sudo rm -r /usr/local/include/node
+$sudo rm -r /usr/local/lib/node_modules
+
+$sudo rm -r ~/.npm/
+$sudo rm -r ~/.node_repl_history
+$sudo rm -r /usr/local/bin/npm
+$sudo rm -r /usr/local/share/man/man1/node.1
+$sudo rm -r /usr/local/lib/dtrace/node.d
+```
+### Download Multiple Node Js Versions
+```bash
+#Install NVM using brew
+$brew install nvm
+
+#Create nvm directory in HOME
+$mkdir ~/.nvm
+```
+```bash
+#Add the configs below in ~/.zshrc
+export NVM_DIR="$HOME/.nvm"
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
+[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
+```
+```bash
+#Then run the command below
+$source ~/.zshrc
+```
+### Node Version Manager Commands
+```bash
+#Install current LTS Node Version
+$nvm install --lts
+
+#Check installed node version
+$node --version
+
+#Install specific node version 
+$nvm install 14
+
+#Use specific node version
+$nvm use 16
+
+#Uninstall specific node version
+$nvm uninstall 14
+
+#List all node version
+$nvm ls
+
+#Set the latest node version as the default
+$nvm alias default node
+
+#After install the latest Version Re-install any global package
+$nvm install node --reinstall-packages-from=node
+```
 ### Performance
 - Blocking codes halt the loop -> affect performance
 
