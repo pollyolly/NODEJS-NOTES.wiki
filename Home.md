@@ -77,7 +77,7 @@ $nvm alias default node
 $nvm install node --reinstall-packages-from=node
 ```
 ### Generate Executable Node Js
-As of this day pkg support below >= node18 for compilation of single executable file.
+As of this day [Pkg](https://www.npmjs.com/package/pkg) support below >= node18 for compilation of single executable file.
 ```bash
 #Install pkg
 $npm install -g pkg
@@ -88,7 +88,16 @@ $pkg index.js --targets node18-macos-arm64 -o test_execute
 #Run the executable file
 ./test_execute
 ```
+Best alternative is [Bun](https://bun.com/docs/bundler/executables)
+```bash
+#Install bun
+$npm install -g bun
 
+$bun build index.js --compile --outfile test_file
+
+#Run the executable file
+./test_file
+```
 ### Performance
 - Blocking codes halt the loop -> affect performance
 
