@@ -98,6 +98,19 @@ $bun build index.js --compile --outfile test_file
 #Run the executable file
 ./test_file
 ```
+### Run executable file using PM2 
+Install PM2 as local dependency
+```
+$npm install pm2 --dev
+```
+Add the executable file in PM2
+```
+./node_modules/pm2/bin/pm2 start -f --watch --interpreter none ./test_file
+```
+Check PM2 list
+```
+./node_modules/pm2/bin/pm2 list
+```
 ### Performance
 - Blocking codes halt the loop -> affect performance
 
