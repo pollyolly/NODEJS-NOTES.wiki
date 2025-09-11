@@ -99,6 +99,8 @@ $bun build index.js --compile --outfile test_file
 ./test_file
 ```
 ### Run executable file using PM2 
+Running executable file using PM2 support any executable files. You can create executable file in Go and Nodejs tha can be run using PM2.
+
 Install PM2 as local dependency
 ```
 $npm install pm2 --dev
