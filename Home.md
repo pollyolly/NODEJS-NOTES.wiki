@@ -104,7 +104,7 @@ $pkg index.js --targets node18-macos-arm64 -o test_execute
 #Run the executable file
 ./test_execute
 ```
-Best alternative is [Bun](https://bun.com/docs/bundler/executables)
+Best alternative is [Bun](https://bun.com/docs/bundler/executables) and [Deno](https://docs.deno.com/runtime/reference/cli/compile/)
 ```bash
 #Install bun
 $npm install -g bun
