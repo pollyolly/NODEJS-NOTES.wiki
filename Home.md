@@ -215,6 +215,21 @@ $pm install -g pm2
 $pm2 start app.js -i max  # Runs app on all available CPU cores
 ```
 [PM2 Sample Setup](https://medium.com/aws-tip/nodejs-wiki-development-setup-2f5b03d1cec6)
+
+Large File Upload
+```javascript
+const fs = require('fs');
+const express = require('express');
+const app = express();
+
+app.post('/upload', (req, res) => {
+  const writeStream = fs.createWriteStream('./uploads/file.txt');
+  req.pipe(writeStream);
+  req.on('end', () => {
+    res.send('File uploaded successfully!');
+  });
+});
+```
 ### Security
 sql 
 - use parameter in sql to prevent sql injection
