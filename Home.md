@@ -12,11 +12,11 @@
 
 [dotenv](https://www.npmjs.com/package/dotenv) - env
 
-[joi](https://www.npmjs.com/package/joi) - clean inputs
+[joi](https://www.npmjs.com/package/joi) - Validate inputs
 
-[pm2](https://www.npmjs.com/package/pm2) - process manager
+[pm2](https://www.npmjs.com/package/pm2) - Process manager
 
-[cluster](https://www.npmjs.com/package/cluster) - 
+[cluster](https://www.npmjs.com/package/cluster)
 
 [express-rate-limit](https://www.npmjs.com/package/express-rate-limit) - Routing request limiter
 
