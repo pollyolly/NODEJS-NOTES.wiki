@@ -3,8 +3,24 @@
 - Node Js runs on Single Threaded Loop
 - Off loads heavy work (file system, database etc) to background thread
 - Always use asynchronous (Promise and async-await) to maximize performance
-### Other Resource
+### Learning Resource
 [Real World Example](https://www.w3schools.com/nodejs/nodejs_real_world_examples.asp)
+### Useful Packages
+[Mutler](https://www.npmjs.com/package/multer) - File Upload
+
+[jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) - JWT
+
+[dotenv](https://www.npmjs.com/package/dotenv) - env
+
+[joi](https://www.npmjs.com/package/joi) - clean inputs
+
+[pm2](https://www.npmjs.com/package/pm2) - process manager
+
+[cluster](https://www.npmjs.com/package/cluster) - 
+
+[express-rate-limit](https://www.npmjs.com/package/express-rate-limit) - Routing request limiter
+
+[express-mongo-sanitizer](https://www.npmjs.com/package/express-mongo-sanitize) - Sanitize input
 ### Complete Uninstall Node Js
 ```bash
 $which node
