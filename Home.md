@@ -6,7 +6,7 @@
 ### Learning Resource
 [Real World Example](https://www.w3schools.com/nodejs/nodejs_real_world_examples.asp)
 ### Useful Packages
-[Mutler](https://www.npmjs.com/package/multer) - File Upload
+[Mutler](https://www.npmjs.com/package/multer) - File Upload using Stream can handle Large File
 
 [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) - JWT
 
