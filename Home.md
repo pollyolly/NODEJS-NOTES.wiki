@@ -175,6 +175,8 @@ function getUser(id) {
   cache.set(id, user);
   return user;
 }
+```
+```javascript
 //Redis (persistent and distributed)
 const redis = require('redis');
 const client = redis.createClient();
@@ -252,6 +254,7 @@ const decoded = jwt.verify(token, process.env.JWT_SECRET);
 ```
 helmet
 - protect from xss, clickjacking and other header settings.
+- use Secure Content Policy
 ```javascript
 const helmet = require('helmet');
 app.use(helmet());
